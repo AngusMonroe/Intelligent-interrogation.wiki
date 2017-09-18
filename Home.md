@@ -28,4 +28,4 @@
 
 ### 二．技术选型
 
-![framework.jpg](http://jiantuku.com/?utm_source=doubangroup#/albums/11975/file_1505701952935_72af.png)
+![framework.jpg](https://i.loli.net/2017/09/18/59bf32b197b4b.png)
