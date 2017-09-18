@@ -28,4 +28,4 @@
 
 ### 二．技术选型
 
-![framework.jpg](https://i.loli.net/2017/09/18/59bf32b197b4b.png)
+![framework.jpg](https://ooo.0o0.ooo/2017/09/18/59bf32b234372.png)
